@@ -1,7 +1,7 @@
 #My Profile
 <p align="center" ><img  src = "BlackWhiteandGreenModernTechnologyAnimatedLogo1-ezgif.com-optipng.png" width = 250px></p>
 <h1 align="center">Hi 👋, I'm Ravindu Devinda</h1>
-<h3 align="center">| `Undergraduate BICT Student | </h3>
+<h3 align="center">| `Graduate BICT Student | </h3>
 
 ---
 <p>
@@ -10,7 +10,7 @@
 
 - 🧑‍🎓 I’m an Undergraduate at *Rajarata University Of Sri Lanka*
 
-- 💬 Ask me about *Networking | python | Cybersecurity*
+- 💬 Ask me about *Networking | python | Cybersecurity | Software Engineering | Web Developer *
 
 - 📫 How to reach me *rdevinda499@gmail.com*
   
